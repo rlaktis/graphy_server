@@ -1,4 +1,4 @@
-FROM node:hydrogen-buster
+FROM 18.17.1
 COPY graphserver.js .
 COPY package.json .
 COPY UScities.json .
